@@ -21,6 +21,8 @@ That answer travels back: "then I am 2", "then I am 3", until it reaches you. Ea
 solved a smaller version of the same problem, and the front of the queue was the stopping
 point.
 
+![The queue analogy: the question travels to the front, the answer comes back adding one at each step](images/queue-analogy.svg)
+
 ### Visual Example: Factorial
 ```
 5! = 5 * 4!
