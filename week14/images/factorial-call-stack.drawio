@@ -1,0 +1,72 @@
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="factorial-call-stack" name="factorial call stack">
+    <mxGraphModel dx="800" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="title" value="factorial(5): the call stack" style="text;html=1;align=left;verticalAlign=middle;fontSize=17;fontStyle=1;fontColor=#1A202C;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="400" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="down = winding (each call waits), up = unwinding (values come back)" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;fontColor=#4A5568;" vertex="1" parent="1">
+          <mxGeometry x="40" y="48" width="520" height="20" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f5" value="&lt;b&gt;factorial(5)&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#4A5568&quot;&gt;5 * factorial(4)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F7FA;strokeColor=#4A5568;fontColor=#1A202C;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="200" y="100" width="200" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="f4" value="&lt;b&gt;factorial(4)&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#4A5568&quot;&gt;4 * factorial(3)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F7FA;strokeColor=#4A5568;fontColor=#1A202C;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="200" y="200" width="200" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="f3" value="&lt;b&gt;factorial(3)&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#4A5568&quot;&gt;3 * factorial(2)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F7FA;strokeColor=#4A5568;fontColor=#1A202C;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="200" y="300" width="200" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="f2" value="&lt;b&gt;factorial(2)&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#4A5568&quot;&gt;2 * factorial(1)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F7FA;strokeColor=#4A5568;fontColor=#1A202C;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="200" y="400" width="200" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="f1" value="&lt;b&gt;factorial(1)&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#2F855A&quot;&gt;base case: return 1&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6F4EA;strokeColor=#2F855A;strokeWidth=2;fontColor=#22543D;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="200" y="500" width="200" height="56" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c54" value="calls" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#718096;fontColor=#718096;fontSize=12;labelBackgroundColor=none;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="f5" target="f4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c43" value="calls" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#718096;fontColor=#718096;fontSize=12;labelBackgroundColor=none;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="f4" target="f3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c32" value="calls" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#718096;fontColor=#718096;fontSize=12;labelBackgroundColor=none;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="f3" target="f2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" value="calls" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#718096;fontColor=#718096;fontSize=12;labelBackgroundColor=none;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="f2" target="f1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="r12" value="returns 1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#2B6CB0;fontColor=#2B6CB0;fontSize=12;labelBackgroundColor=none;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="f1" target="f2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r23" value="returns 2 = 2 * 1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#2B6CB0;fontColor=#2B6CB0;fontSize=12;labelBackgroundColor=none;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="f2" target="f3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r34" value="returns 6 = 3 * 2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#2B6CB0;fontColor=#2B6CB0;fontSize=12;labelBackgroundColor=none;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="f3" target="f4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r45" value="returns 24 = 4 * 6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#2B6CB0;fontColor=#2B6CB0;fontSize=12;labelBackgroundColor=none;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="f4" target="f5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="result" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#2B6CB0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="f5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="490" y="128" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="resultLabel" value="&lt;b&gt;120&lt;/b&gt;&lt;br&gt;= 5 * 24" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;fontColor=#2B6CB0;" vertex="1" parent="1">
+          <mxGeometry x="496" y="110" width="110" height="36" as="geometry" />
+        </mxCell>
+
+        <mxCell id="footnote" value="Nothing is multiplied until factorial(1) returns: the five frames all wait on the stack." style="text;html=1;align=left;verticalAlign=middle;fontSize=13;fontColor=#4A5568;" vertex="1" parent="1">
+          <mxGeometry x="40" y="590" width="580" height="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

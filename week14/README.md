@@ -33,6 +33,12 @@ point.
 The calls go **up** (winding), then the answers come back **down** (unwinding). Nothing is
 multiplied until the base case is reached.
 
+![Call stack for factorial(5): five frames wind up, then the values unwind back](images/factorial-call-stack.svg)
+
+The editable source is `images/factorial-call-stack.drawio`. Open it at
+[app.diagrams.net](https://app.diagrams.net) (File, Open From, Device) to change it, then
+export a new SVG over `images/factorial-call-stack.svg`.
+
 ---
 
 ## 2. Base Case
