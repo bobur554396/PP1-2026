@@ -286,6 +286,8 @@ photo
 left in queue: 0
 ```
 
+![Print queue over six commands: jobs leave the front in the order they arrived](images/print-queue-simulation.svg)
+
 Jobs are served in the order they arrived, no matter what arrives in between. The `empty`
 branch matters: without it, a `dequeue` on an empty queue is undefined behaviour.
 

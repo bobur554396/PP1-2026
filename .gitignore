@@ -70,3 +70,7 @@ Temporary Items
 
 # End of https://www.toptal.com/developers/gitignore/api/c++,macos
 .vscode
+
+# draw.io sources: only the exported .svg goes in the repo
+*.drawio
+*.drawio.bkp
